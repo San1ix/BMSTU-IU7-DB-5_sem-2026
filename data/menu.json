@@ -1,0 +1,7202 @@
+[
+    {
+        "menu_item_id": 2,
+        "category": "Свежая выпечка",
+        "name": "Пекан с кленовым сиропом",
+        "unit": "г",
+        "portion_size": 95,
+        "price": "263.34",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 3,
+        "category": "Холодный кофе",
+        "name": "Бамбл кофе на Овсяном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "332.82",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 4,
+        "category": "Холодный кофе",
+        "name": "Айс Капучино на Кокосовом",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "300.94",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 5,
+        "category": "Чай и матча",
+        "name": "Чай Эрл Грей на Фундучном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "259.12",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 6,
+        "category": "Холодный кофе",
+        "name": "Айс Латте на Кокосовом",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "341.65",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 7,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Лаванда-Черника Классический",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "332.53",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 8,
+        "category": "Авторский кофе",
+        "name": "Раф Лавандовый Specialty",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "287.72",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 9,
+        "category": "Классический кофе",
+        "name": "Капучино (Колумбия)",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "338.26",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 10,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Малина-Маракуйя на Кокосовом",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "255.50",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 11,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Цитрус-Имбирь Без кофеина",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "253.45",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 12,
+        "category": "Свежая выпечка",
+        "name": "Чизкейк Нью-Йорк",
+        "unit": "г",
+        "portion_size": 150,
+        "price": "304.20",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 13,
+        "category": "Лимонады и фреши",
+        "name": "Апельсиновый фреш на Фундучном",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "433.91",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 16,
+        "category": "Свежая выпечка",
+        "name": "Шоколадный маффин",
+        "unit": "г",
+        "portion_size": 150,
+        "price": "198.53",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 17,
+        "category": "Классический кофе",
+        "name": "Эспрессо (Бленд)",
+        "unit": "мл",
+        "portion_size": 60,
+        "price": "161.30",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 19,
+        "category": "Холодный кофе",
+        "name": "Колд Брю классический на Овсяном",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "237.02",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 20,
+        "category": "Чай и матча",
+        "name": "Матча Латте голубая Классический",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "328.77",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 21,
+        "category": "Авторский кофе",
+        "name": "Раф Цитрусовый с Лавандой",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "301.71",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 22,
+        "category": "Холодный кофе",
+        "name": "Эспрессо-тоник Классический",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "343.64",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 23,
+        "category": "Холодный кофе",
+        "name": "Колд Брю классический на Миндальном",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "284.23",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 25,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Цитрус-Имбирь Пряный",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "358.73",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 26,
+        "category": "Чай и матча",
+        "name": "Матча Латте зеленый на Овсяном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "401.14",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 27,
+        "category": "Чай и матча",
+        "name": "Гречишный чай Ку Цяо Соленая карамель",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "206.31",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 28,
+        "category": "Чай и матча",
+        "name": "Чай Сенча зеленый Пряный",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "201.01",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 30,
+        "category": "Чай и матча",
+        "name": "Чай Эрл Грей Specialty",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "210.78",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 31,
+        "category": "Авторский кофе",
+        "name": "Раф Ванильный Классический",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "405.77",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 32,
+        "category": "Свежая выпечка",
+        "name": "Улитка с корицей",
+        "unit": "г",
+        "portion_size": 110,
+        "price": "184.85",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 33,
+        "category": "Классический кофе",
+        "name": "Флэт Уайт (Эфиопия)",
+        "unit": "мл",
+        "portion_size": 200,
+        "price": "247.98",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 34,
+        "category": "Свежая выпечка",
+        "name": "Брауни с фундуком",
+        "unit": "г",
+        "portion_size": 100,
+        "price": "175.33",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 35,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Малина-Маракуйя на Миндальном",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "310.95",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 36,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Цитрус-Имбирь с Лавандой",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "302.85",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 37,
+        "category": "Классический кофе",
+        "name": "Американо (Колумбия)",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "162.94",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 38,
+        "category": "Чай и матча",
+        "name": "Молочный улун на Миндальном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "280.35",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 39,
+        "category": "Авторский кофе",
+        "name": "Раф Лавандовый с Лавандой",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "376.20",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 40,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Малина-Маракуйя Без кофеина",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "326.30",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 41,
+        "category": "Авторский кофе",
+        "name": "Латте Соленая карамель на Овсяном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "330.80",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 42,
+        "category": "Классический кофе",
+        "name": "Латте (Кения)",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "310.45",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 43,
+        "category": "Авторский кофе",
+        "name": "Раф Лавандовый Двойной",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "321.60",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 44,
+        "category": "Лимонады и фреши",
+        "name": "Грейпфрутовый фреш Specialty",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "443.99",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 45,
+        "category": "Чай и матча",
+        "name": "Матча Латте голубая с Лавандой",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "419.47",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 198,
+        "category": "Сезонные новинки",
+        "name": "Латте Сакура-Клубника [Весна] Specialty",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "350.94",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 47,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Малина-Маракуйя Specialty",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "287.98",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 48,
+        "category": "Лимонады и фреши",
+        "name": "Апельсиновый фреш на Кокосовом",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "393.45",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 49,
+        "category": "Авторский кофе",
+        "name": "Латте Соленая карамель на Фундучном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "317.07",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 50,
+        "category": "Авторский кофе",
+        "name": "Латте Соленая карамель Соленая карамель",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "273.44",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 51,
+        "category": "Холодный кофе",
+        "name": "Эспрессо-тоник на Кокосовом",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "315.73",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 52,
+        "category": "Свежая выпечка",
+        "name": "Круассан миндальный",
+        "unit": "г",
+        "portion_size": 120,
+        "price": "268.62",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 53,
+        "category": "Чай и матча",
+        "name": "Чай Сенча зеленый Без кофеина",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "228.25",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 54,
+        "category": "Чай и матча",
+        "name": "Молочный улун с Лавандой",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "246.17",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 55,
+        "category": "Авторский кофе",
+        "name": "Раф Лавандовый на Фундучном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "354.92",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 56,
+        "category": "Чай и матча",
+        "name": "Молочный улун Пряный",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "215.47",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 57,
+        "category": "Чай и матча",
+        "name": "Чай Сенча зеленый Specialty",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "185.78",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 58,
+        "category": "Авторский кофе",
+        "name": "Латте Фисташка-Малина Классический",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "344.45",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 59,
+        "category": "Свежая выпечка",
+        "name": "Круассан классический",
+        "unit": "г",
+        "portion_size": 80,
+        "price": "208.39",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 60,
+        "category": "Холодный кофе",
+        "name": "Бамбл кофе Specialty",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "384.08",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 61,
+        "category": "Авторский кофе",
+        "name": "Раф Цитрусовый на Фундучном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "292.50",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 62,
+        "category": "Авторский кофе",
+        "name": "Моккачино Темный шоколад Двойной",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "378.55",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 63,
+        "category": "Холодный кофе",
+        "name": "Колд Брю классический на Кокосовом",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "307.55",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 64,
+        "category": "Авторский кофе",
+        "name": "Раф Цитрусовый на Кокосовом",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "362.88",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 65,
+        "category": "Чай и матча",
+        "name": "Молочный улун Specialty",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "233.06",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 67,
+        "category": "Чай и матча",
+        "name": "Гречишный чай Ку Цяо на Овсяном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "254.14",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 68,
+        "category": "Холодный кофе",
+        "name": "Бамбл кофе Двойной",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "417.87",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 69,
+        "category": "Авторский кофе",
+        "name": "Раф Цитрусовый на Овсяном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "292.17",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 70,
+        "category": "Холодный кофе",
+        "name": "Бамбл кофе Классический",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "359.34",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 71,
+        "category": "Холодный кофе",
+        "name": "Эспрессо-тоник на Фундучном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "329.63",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 72,
+        "category": "Авторский кофе",
+        "name": "Раф Ванильный Соленая карамель",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "357.16",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 73,
+        "category": "Чай и матча",
+        "name": "Гречишный чай Ку Цяо Классический",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "229.16",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 74,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Малина-Маракуйя на Кокосовом",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "280.88",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 77,
+        "category": "Холодный кофе",
+        "name": "Эспрессо-тоник Двойной",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "295.16",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 78,
+        "category": "Лимонады и фреши",
+        "name": "Грейпфрутовый фреш Соленая карамель",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "417.86",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 79,
+        "category": "Чай и матча",
+        "name": "Чай Сенча зеленый на Фундучном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "204.24",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 80,
+        "category": "Классический кофе",
+        "name": "Американо (Кения)",
+        "unit": "мл",
+        "portion_size": 200,
+        "price": "173.65",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 81,
+        "category": "Лимонады и фреши",
+        "name": "Грейпфрутовый фреш с Лавандой",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "329.66",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 82,
+        "category": "Авторский кофе",
+        "name": "Латте Соленая карамель на Овсяном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "315.79",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 83,
+        "category": "Классический кофе",
+        "name": "Латте (Гватемала)",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "341.43",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 84,
+        "category": "Чай и матча",
+        "name": "Гречишный чай Ку Цяо Без кофеина",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "242.76",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 85,
+        "category": "Лимонады и фреши",
+        "name": "Грейпфрутовый фреш Пряный",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "310.71",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 86,
+        "category": "Классический кофе",
+        "name": "Капучино (Гватемала)",
+        "unit": "мл",
+        "portion_size": 200,
+        "price": "303.74",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 87,
+        "category": "Чай и матча",
+        "name": "Молочный улун Без кофеина",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "269.69",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 88,
+        "category": "Классический кофе",
+        "name": "Капучино (Бленд)",
+        "unit": "мл",
+        "portion_size": 200,
+        "price": "357.87",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 89,
+        "category": "Чай и матча",
+        "name": "Молочный улун на Фундучном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "271.83",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 90,
+        "category": "Лимонады и фреши",
+        "name": "Апельсиновый фреш на Овсяном",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "404.71",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 91,
+        "category": "Чай и матча",
+        "name": "Гречишный чай Ку Цяо Пряный",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "269.61",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 92,
+        "category": "Авторский кофе",
+        "name": "Латте Фисташка-Малина Specialty",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "359.59",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 94,
+        "category": "Авторский кофе",
+        "name": "Раф Ванильный Пряный",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "314.75",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 95,
+        "category": "Авторский кофе",
+        "name": "Моккачино Темный шоколад на Овсяном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "299.79",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 96,
+        "category": "Лимонады и фреши",
+        "name": "Апельсиновый фреш на Кокосовом",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "290.63",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 97,
+        "category": "Классический кофе",
+        "name": "Эспрессо (Гватемала)",
+        "unit": "мл",
+        "portion_size": 60,
+        "price": "150.58",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 98,
+        "category": "Авторский кофе",
+        "name": "Раф Цитрусовый на Фундучном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "320.24",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 100,
+        "category": "Авторский кофе",
+        "name": "Латте Фисташка-Малина на Кокосовом",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "392.94",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 101,
+        "category": "Чай и матча",
+        "name": "Чай Сенча зеленый на Кокосовом",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "227.78",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 102,
+        "category": "Классический кофе",
+        "name": "Кортадо (Кения)",
+        "unit": "мл",
+        "portion_size": 150,
+        "price": "237.00",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 103,
+        "category": "Классический кофе",
+        "name": "Латте (Эфиопия)",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "351.94",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 106,
+        "category": "Классический кофе",
+        "name": "Фильтр-кофе (Эфиопия)",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "189.05",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 107,
+        "category": "Авторский кофе",
+        "name": "Раф Ванильный Классический",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "321.34",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 108,
+        "category": "Классический кофе",
+        "name": "Фильтр-кофе (Гватемала)",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "176.53",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 109,
+        "category": "Авторский кофе",
+        "name": "Раф Ванильный на Кокосовом",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "399.55",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 110,
+        "category": "Чай и матча",
+        "name": "Матча Латте голубая Specialty",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "297.97",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 111,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Цитрус-Имбирь Соленая карамель",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "320.05",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 113,
+        "category": "Авторский кофе",
+        "name": "Латте Фисташка-Малина Без кофеина",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "397.29",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 114,
+        "category": "Лимонады и фреши",
+        "name": "Апельсиновый фреш Без кофеина",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "400.80",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 115,
+        "category": "Лимонады и фреши",
+        "name": "Грейпфрутовый фреш с Лавандой",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "305.73",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 116,
+        "category": "Холодный кофе",
+        "name": "Эспрессо-тоник на Миндальном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "350.29",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 93,
+        "category": "Сезонные новинки",
+        "name": "Лавандовый матча-латте [Весна] на Фундучном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "413.22",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 118,
+        "category": "Авторский кофе",
+        "name": "Латте Соленая карамель на Миндальном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "328.85",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 119,
+        "category": "Классический кофе",
+        "name": "Флэт Уайт (Колумбия)",
+        "unit": "мл",
+        "portion_size": 200,
+        "price": "280.16",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 120,
+        "category": "Классический кофе",
+        "name": "Флэт Уайт (Бразилия)",
+        "unit": "мл",
+        "portion_size": 200,
+        "price": "258.96",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 112,
+        "category": "Сезонные новинки",
+        "name": "Лавандовый матча-латте [Весна] Соленая карамель",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "379.47",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 117,
+        "category": "Сезонные новинки",
+        "name": "Травяной сбор с чабрецом и медом [Весна] Пряный",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "226.50",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 167,
+        "category": "Сезонные новинки",
+        "name": "Латте Сакура-Клубника [Весна] Соленая карамель",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "366.08",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 752,
+        "category": "Сезонные новинки",
+        "name": "Жасминовый раф [Весна] Пряный",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "350.21",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 121,
+        "category": "Авторский кофе",
+        "name": "Раф Лавандовый Классический",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "299.31",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 122,
+        "category": "Холодный кофе",
+        "name": "Бамбл кофе Без кофеина",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "416.84",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 123,
+        "category": "Классический кофе",
+        "name": "Капучино (Бленд)",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "335.38",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 124,
+        "category": "Чай и матча",
+        "name": "Чай Сенча зеленый с Лавандой",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "204.85",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 125,
+        "category": "Лимонады и фреши",
+        "name": "Апельсиновый фреш Классический",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "349.49",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 126,
+        "category": "Холодный кофе",
+        "name": "Колд Брю классический на Овсяном",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "235.93",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 14,
+        "category": "Сезонные новинки",
+        "name": "Латте Сакура-Клубника [Весна] Без кофеина",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "328.90",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 128,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Малина-Маракуйя на Миндальном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "264.96",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 129,
+        "category": "Чай и матча",
+        "name": "Чай Эрл Грей на Овсяном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "246.01",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 130,
+        "category": "Лимонады и фреши",
+        "name": "Апельсиновый фреш Классический",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "352.96",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 131,
+        "category": "Классический кофе",
+        "name": "Американо (Гватемала)",
+        "unit": "мл",
+        "portion_size": 200,
+        "price": "176.14",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 132,
+        "category": "Авторский кофе",
+        "name": "Раф Лавандовый Без кофеина",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "372.29",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 24,
+        "category": "Сезонные новинки",
+        "name": "Жасминовый раф [Весна] на Кокосовом",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "373.37",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 134,
+        "category": "Чай и матча",
+        "name": "Гречишный чай Ку Цяо Specialty",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "262.07",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 135,
+        "category": "Чай и матча",
+        "name": "Чай Сенча зеленый Классический",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "250.68",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 66,
+        "category": "Сезонные новинки",
+        "name": "Латте Сакура-Клубника [Весна] Соленая карамель",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "282.42",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 420,
+        "category": "Сезонные новинки",
+        "name": "Лавандовый матча-латте [Весна] на Миндальном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "388.21",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 138,
+        "category": "Классический кофе",
+        "name": "Кортадо (Колумбия)",
+        "unit": "мл",
+        "portion_size": 150,
+        "price": "184.49",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 139,
+        "category": "Классический кофе",
+        "name": "Эспрессо (Бленд)",
+        "unit": "мл",
+        "portion_size": 30,
+        "price": "133.42",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 140,
+        "category": "Авторский кофе",
+        "name": "Моккачино Темный шоколад Соленая карамель",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "339.01",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 141,
+        "category": "Авторский кофе",
+        "name": "Латте Фисташка-Малина Классический",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "276.31",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 142,
+        "category": "Авторский кофе",
+        "name": "Латте Фисташка-Малина Specialty",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "407.76",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 143,
+        "category": "Авторский кофе",
+        "name": "Латте Фисташка-Малина на Фундучном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "325.43",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 144,
+        "category": "Классический кофе",
+        "name": "Капучино (Колумбия)",
+        "unit": "мл",
+        "portion_size": 200,
+        "price": "261.90",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 145,
+        "category": "Классический кофе",
+        "name": "Американо (Бленд)",
+        "unit": "мл",
+        "portion_size": 200,
+        "price": "237.35",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 146,
+        "category": "Чай и матча",
+        "name": "Гречишный чай Ку Цяо на Кокосовом",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "222.56",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 147,
+        "category": "Чай и матча",
+        "name": "Чай Эрл Грей с Лавандой",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "229.20",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 148,
+        "category": "Классический кофе",
+        "name": "Капучино (Кения)",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "261.68",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 149,
+        "category": "Авторский кофе",
+        "name": "Моккачино Темный шоколад Specialty",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "330.30",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 150,
+        "category": "Авторский кофе",
+        "name": "Латте Фисташка-Малина Без кофеина",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "392.73",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 151,
+        "category": "Холодный кофе",
+        "name": "Айс Латте Без кофеина",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "336.93",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 152,
+        "category": "Авторский кофе",
+        "name": "Латте Соленая карамель на Кокосовом",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "342.11",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 153,
+        "category": "Классический кофе",
+        "name": "Кортадо (Бленд)",
+        "unit": "мл",
+        "portion_size": 150,
+        "price": "205.85",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 154,
+        "category": "Лимонады и фреши",
+        "name": "Грейпфрутовый фреш на Овсяном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "374.80",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 425,
+        "category": "Сезонные новинки",
+        "name": "Латте Сакура-Клубника [Весна] Пряный",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "345.88",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 156,
+        "category": "Классический кофе",
+        "name": "Капучино (Гватемала)",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "345.45",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 429,
+        "category": "Сезонные новинки",
+        "name": "Латте Сакура-Клубника [Весна] Двойной",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "414.36",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 158,
+        "category": "Авторский кофе",
+        "name": "Моккачино Темный шоколад Классический",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "317.17",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 467,
+        "category": "Сезонные новинки",
+        "name": "Латте Сакура-Клубника [Весна] Классический",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "382.51",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 160,
+        "category": "Чай и матча",
+        "name": "Матча Латте голубая на Миндальном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "389.25",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 161,
+        "category": "Холодный кофе",
+        "name": "Эспрессо-тоник на Овсяном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "274.70",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 162,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Малина-Маракуйя Пряный",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "372.60",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 163,
+        "category": "Авторский кофе",
+        "name": "Моккачино Темный шоколад Без кофеина",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "379.62",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 476,
+        "category": "Сезонные новинки",
+        "name": "Латте Сакура-Клубника [Весна] Specialty",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "354.57",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 488,
+        "category": "Сезонные новинки",
+        "name": "Травяной сбор с чабрецом и медом [Весна] с Лавандой",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "272.45",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 166,
+        "category": "Чай и матча",
+        "name": "Матча Латте зеленый Классический",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "380.91",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 496,
+        "category": "Сезонные новинки",
+        "name": "Латте Сакура-Клубника [Весна] Классический",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "348.23",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 168,
+        "category": "Чай и матча",
+        "name": "Матча Латте зеленый Без кофеина",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "300.63",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 169,
+        "category": "Авторский кофе",
+        "name": "Моккачино Темный шоколад с Лавандой",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "276.39",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 170,
+        "category": "Лимонады и фреши",
+        "name": "Грейпфрутовый фреш Двойной",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "306.92",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 513,
+        "category": "Сезонные новинки",
+        "name": "Травяной сбор с чабрецом и медом [Весна] Specialty",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "261.61",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 172,
+        "category": "Авторский кофе",
+        "name": "Раф Цитрусовый Двойной",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "424.57",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 173,
+        "category": "Чай и матча",
+        "name": "Чай Эрл Грей Пряный",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "248.03",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 175,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Цитрус-Имбирь на Миндальном",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "355.87",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 176,
+        "category": "Холодный кофе",
+        "name": "Эспрессо-тоник Specialty",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "311.59",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 177,
+        "category": "Классический кофе",
+        "name": "Эспрессо (Эфиопия)",
+        "unit": "мл",
+        "portion_size": 60,
+        "price": "142.95",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 178,
+        "category": "Классический кофе",
+        "name": "Капучино (Гватемала)",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "249.87",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 179,
+        "category": "Чай и матча",
+        "name": "Чай Эрл Грей на Кокосовом",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "193.23",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 180,
+        "category": "Классический кофе",
+        "name": "Эспрессо (Гватемала)",
+        "unit": "мл",
+        "portion_size": 30,
+        "price": "155.16",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 514,
+        "category": "Сезонные новинки",
+        "name": "Лавандовый матча-латте [Весна] Пряный",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "330.59",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 182,
+        "category": "Холодный кофе",
+        "name": "Айс Капучино Пряный",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "328.29",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 183,
+        "category": "Лимонады и фреши",
+        "name": "Апельсиновый фреш с Лавандой",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "322.78",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 184,
+        "category": "Авторский кофе",
+        "name": "Раф Цитрусовый Классический",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "397.91",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 185,
+        "category": "Чай и матча",
+        "name": "Чай Эрл Грей на Миндальном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "229.99",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 186,
+        "category": "Холодный кофе",
+        "name": "Айс Латте Двойной",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "340.82",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 187,
+        "category": "Классический кофе",
+        "name": "Флэт Уайт (Гватемала)",
+        "unit": "мл",
+        "portion_size": 200,
+        "price": "241.50",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 518,
+        "category": "Сезонные новинки",
+        "name": "Латте Сакура-Клубника [Весна] на Миндальном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "343.18",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 549,
+        "category": "Сезонные новинки",
+        "name": "Лавандовый матча-латте [Весна] на Миндальном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "375.87",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 190,
+        "category": "Авторский кофе",
+        "name": "Моккачино Темный шоколад на Овсяном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "378.85",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 191,
+        "category": "Чай и матча",
+        "name": "Матча Латте голубая на Кокосовом",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "287.57",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 192,
+        "category": "Чай и матча",
+        "name": "Чай Эрл Грей Двойной",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "214.37",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 193,
+        "category": "Чай и матча",
+        "name": "Молочный улун на Кокосовом",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "206.59",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 194,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Цитрус-Имбирь Без кофеина",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "350.11",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 555,
+        "category": "Сезонные новинки",
+        "name": "Латте Сакура-Клубника [Весна] Двойной",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "324.86",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 196,
+        "category": "Авторский кофе",
+        "name": "Раф Цитрусовый Пряный",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "386.32",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 197,
+        "category": "Чай и матча",
+        "name": "Матча Латте зеленый Классический",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "328.39",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 556,
+        "category": "Сезонные новинки",
+        "name": "Лавандовый матча-латте [Весна] Без кофеина",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "314.34",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 199,
+        "category": "Лимонады и фреши",
+        "name": "Апельсиновый фреш Двойной",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "371.44",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 200,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Цитрус-Имбирь на Овсяном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "335.23",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 558,
+        "category": "Сезонные новинки",
+        "name": "Латте Сакура-Клубника [Весна] на Кокосовом",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "404.75",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 202,
+        "category": "Чай и матча",
+        "name": "Матча Латте зеленый на Фундучном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "393.67",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 203,
+        "category": "Авторский кофе",
+        "name": "Латте Фисташка-Малина на Овсяном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "290.04",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 204,
+        "category": "Классический кофе",
+        "name": "Латте (Бразилия)",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "277.55",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 205,
+        "category": "Авторский кофе",
+        "name": "Раф Лавандовый с Лавандой",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "353.47",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 562,
+        "category": "Сезонные новинки",
+        "name": "Латте Сакура-Клубника [Весна] с Лавандой",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "406.46",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 207,
+        "category": "Чай и матча",
+        "name": "Матча Латте зеленый на Миндальном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "371.55",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 208,
+        "category": "Чай и матча",
+        "name": "Матча Латте голубая с Лавандой",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "405.13",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 209,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Цитрус-Имбирь Пряный",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "328.56",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 210,
+        "category": "Холодный кофе",
+        "name": "Айс Капучино Без кофеина",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "231.21",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 211,
+        "category": "Классический кофе",
+        "name": "Капучино (Эфиопия)",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "241.16",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 580,
+        "category": "Сезонные новинки",
+        "name": "Лавандовый матча-латте [Весна] с Лавандой",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "369.80",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 213,
+        "category": "Классический кофе",
+        "name": "Фильтр-кофе (Гватемала)",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "180.71",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 214,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Малина-Маракуйя с Лавандой",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "341.25",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 582,
+        "category": "Сезонные новинки",
+        "name": "Жасминовый раф [Весна] Классический",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "293.08",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 583,
+        "category": "Сезонные новинки",
+        "name": "Жасминовый раф [Весна] Двойной",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "374.08",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 593,
+        "category": "Сезонные новинки",
+        "name": "Лавандовый матча-латте [Весна] на Фундучном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "323.73",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 620,
+        "category": "Сезонные новинки",
+        "name": "Жасминовый раф [Весна] Без кофеина",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "295.07",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 219,
+        "category": "Авторский кофе",
+        "name": "Раф Лавандовый Двойной",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "354.80",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 220,
+        "category": "Классический кофе",
+        "name": "Американо (Бразилия)",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "237.72",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 221,
+        "category": "Чай и матча",
+        "name": "Чай Сенча зеленый Двойной",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "245.52",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 222,
+        "category": "Авторский кофе",
+        "name": "Латте Соленая карамель Specialty",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "396.48",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 223,
+        "category": "Авторский кофе",
+        "name": "Моккачино Темный шоколад Классический",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "322.86",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 224,
+        "category": "Чай и матча",
+        "name": "Матча Латте голубая на Кокосовом",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "298.93",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 225,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Лаванда-Черника на Фундучном",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "311.77",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 226,
+        "category": "Холодный кофе",
+        "name": "Айс Капучино на Кокосовом",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "300.03",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 227,
+        "category": "Холодный кофе",
+        "name": "Колд Брю классический на Кокосовом",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "282.13",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 228,
+        "category": "Лимонады и фреши",
+        "name": "Апельсиновый фреш на Миндальном",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "426.00",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 229,
+        "category": "Чай и матча",
+        "name": "Матча Латте голубая Классический",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "410.20",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 230,
+        "category": "Классический кофе",
+        "name": "Американо (Эфиопия)",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "165.34",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 622,
+        "category": "Сезонные новинки",
+        "name": "Травяной сбор с чабрецом и медом [Весна] Без кофеина",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "260.15",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 233,
+        "category": "Авторский кофе",
+        "name": "Латте Соленая карамель Классический",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "262.54",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 234,
+        "category": "Чай и матча",
+        "name": "Чай Сенча зеленый на Овсяном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "218.22",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 235,
+        "category": "Классический кофе",
+        "name": "Латте (Эфиопия)",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "233.29",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 236,
+        "category": "Лимонады и фреши",
+        "name": "Апельсиновый фреш Двойной",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "414.60",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 237,
+        "category": "Классический кофе",
+        "name": "Эспрессо (Кения)",
+        "unit": "мл",
+        "portion_size": 60,
+        "price": "136.61",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 238,
+        "category": "Классический кофе",
+        "name": "Капучино (Эфиопия)",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "342.67",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 239,
+        "category": "Классический кофе",
+        "name": "Кортадо (Эфиопия)",
+        "unit": "мл",
+        "portion_size": 150,
+        "price": "224.65",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 240,
+        "category": "Авторский кофе",
+        "name": "Моккачино Темный шоколад Specialty",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "418.97",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 241,
+        "category": "Лимонады и фреши",
+        "name": "Апельсиновый фреш Specialty",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "425.04",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 242,
+        "category": "Холодный кофе",
+        "name": "Бамбл кофе с Лавандой",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "382.59",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 243,
+        "category": "Авторский кофе",
+        "name": "Раф Ванильный на Овсяном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "378.54",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 636,
+        "category": "Сезонные новинки",
+        "name": "Лавандовый матча-латте [Весна] Specialty",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "417.11",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 245,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Цитрус-Имбирь на Фундучном",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "353.10",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 644,
+        "category": "Сезонные новинки",
+        "name": "Жасминовый раф [Весна] на Фундучном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "290.84",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 645,
+        "category": "Сезонные новинки",
+        "name": "Травяной сбор с чабрецом и медом [Весна] на Овсяном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "227.58",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 248,
+        "category": "Авторский кофе",
+        "name": "Раф Лавандовый Specialty",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "304.07",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 249,
+        "category": "Холодный кофе",
+        "name": "Бамбл кофе Классический",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "446.20",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 250,
+        "category": "Холодный кофе",
+        "name": "Эспрессо-тоник Пряный",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "357.25",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 251,
+        "category": "Авторский кофе",
+        "name": "Моккачино Темный шоколад Двойной",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "411.15",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 252,
+        "category": "Авторский кофе",
+        "name": "Раф Ванильный на Миндальном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "330.82",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 253,
+        "category": "Холодный кофе",
+        "name": "Айс Капучино на Фундучном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "240.68",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 647,
+        "category": "Сезонные новинки",
+        "name": "Жасминовый раф [Весна] на Фундучном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "333.24",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 652,
+        "category": "Сезонные новинки",
+        "name": "Травяной сбор с чабрецом и медом [Весна] Классический",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "220.12",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 256,
+        "category": "Лимонады и фреши",
+        "name": "Грейпфрутовый фреш Классический",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "386.14",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 654,
+        "category": "Сезонные новинки",
+        "name": "Травяной сбор с чабрецом и медом [Весна] на Фундучном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "281.08",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 258,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Цитрус-Имбирь на Овсяном",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "269.36",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 259,
+        "category": "Лимонады и фреши",
+        "name": "Грейпфрутовый фреш Пряный",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "363.17",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 260,
+        "category": "Холодный кофе",
+        "name": "Айс Латте Пряный",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "256.38",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 261,
+        "category": "Авторский кофе",
+        "name": "Латте Фисташка-Малина на Фундучном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "327.20",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 262,
+        "category": "Классический кофе",
+        "name": "Фильтр-кофе (Кения)",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "228.84",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 263,
+        "category": "Лимонады и фреши",
+        "name": "Грейпфрутовый фреш Без кофеина",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "367.82",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 264,
+        "category": "Авторский кофе",
+        "name": "Моккачино Темный шоколад на Миндальном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "352.23",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 265,
+        "category": "Авторский кофе",
+        "name": "Раф Лавандовый на Миндальном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "386.80",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 266,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Лаванда-Черника Пряный",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "286.35",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 267,
+        "category": "Холодный кофе",
+        "name": "Айс Латте с Лавандой",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "242.93",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 268,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Цитрус-Имбирь Классический",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "357.10",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 269,
+        "category": "Холодный кофе",
+        "name": "Колд Брю классический Specialty",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "249.13",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 270,
+        "category": "Чай и матча",
+        "name": "Матча Латте зеленый Пряный",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "295.19",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 271,
+        "category": "Чай и матча",
+        "name": "Матча Латте зеленый Соленая карамель",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "348.43",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 672,
+        "category": "Сезонные новинки",
+        "name": "Лавандовый матча-латте [Весна] Пряный",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "379.19",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 273,
+        "category": "Холодный кофе",
+        "name": "Колд Брю классический Классический",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "264.87",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 274,
+        "category": "Классический кофе",
+        "name": "Эспрессо (Эфиопия)",
+        "unit": "мл",
+        "portion_size": 30,
+        "price": "162.26",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 682,
+        "category": "Сезонные новинки",
+        "name": "Лавандовый матча-латте [Весна] Двойной",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "377.77",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 683,
+        "category": "Сезонные новинки",
+        "name": "Латте Сакура-Клубника [Весна] на Фундучном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "317.08",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 277,
+        "category": "Холодный кофе",
+        "name": "Колд Брю классический Без кофеина",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "247.37",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 278,
+        "category": "Чай и матча",
+        "name": "Матча Латте зеленый Specialty",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "379.44",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 279,
+        "category": "Чай и матча",
+        "name": "Матча Латте голубая на Овсяном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "303.83",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 280,
+        "category": "Чай и матча",
+        "name": "Чай Эрл Грей Соленая карамель",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "194.76",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 281,
+        "category": "Авторский кофе",
+        "name": "Моккачино Темный шоколад с Лавандой",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "335.22",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 282,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Лаванда-Черника на Миндальном",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "382.26",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 283,
+        "category": "Авторский кофе",
+        "name": "Латте Соленая карамель Двойной",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "262.16",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 284,
+        "category": "Классический кофе",
+        "name": "Фильтр-кофе (Бленд)",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "217.89",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 285,
+        "category": "Авторский кофе",
+        "name": "Латте Соленая карамель на Миндальном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "302.97",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 686,
+        "category": "Сезонные новинки",
+        "name": "Лавандовый матча-латте [Весна] Двойной",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "291.61",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 287,
+        "category": "Холодный кофе",
+        "name": "Айс Латте Соленая карамель",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "330.80",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 288,
+        "category": "Холодный кофе",
+        "name": "Бамбл кофе на Фундучном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "447.56",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 289,
+        "category": "Лимонады и фреши",
+        "name": "Грейпфрутовый фреш Двойной",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "417.30",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 290,
+        "category": "Холодный кофе",
+        "name": "Айс Капучино на Овсяном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "248.08",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 292,
+        "category": "Чай и матча",
+        "name": "Молочный улун Двойной",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "203.40",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 293,
+        "category": "Авторский кофе",
+        "name": "Раф Ванильный Двойной",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "383.12",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 294,
+        "category": "Чай и матча",
+        "name": "Чай Эрл Грей Без кофеина",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "238.15",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 295,
+        "category": "Чай и матча",
+        "name": "Гречишный чай Ку Цяо на Миндальном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "208.60",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 296,
+        "category": "Авторский кофе",
+        "name": "Моккачино Темный шоколад на Фундучном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "386.13",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 297,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Лаванда-Черника на Фундучном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "357.88",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 298,
+        "category": "Классический кофе",
+        "name": "Кортадо (Бразилия)",
+        "unit": "мл",
+        "portion_size": 150,
+        "price": "209.21",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 299,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Цитрус-Имбирь на Фундучном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "373.12",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 688,
+        "category": "Сезонные новинки",
+        "name": "Жасминовый раф [Весна] Классический",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "395.22",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 301,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Малина-Маракуйя на Фундучном",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "309.64",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 691,
+        "category": "Сезонные новинки",
+        "name": "Лавандовый матча-латте [Весна] с Лавандой",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "425.67",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 303,
+        "category": "Авторский кофе",
+        "name": "Раф Цитрусовый на Миндальном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "374.61",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 692,
+        "category": "Сезонные новинки",
+        "name": "Жасминовый раф [Весна] Specialty",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "382.92",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 706,
+        "category": "Сезонные новинки",
+        "name": "Лавандовый матча-латте [Весна] Классический",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "316.07",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 306,
+        "category": "Классический кофе",
+        "name": "Латте (Кения)",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "270.87",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 307,
+        "category": "Холодный кофе",
+        "name": "Айс Капучино Specialty",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "275.59",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 308,
+        "category": "Холодный кофе",
+        "name": "Айс Латте с Лавандой",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "325.75",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 309,
+        "category": "Холодный кофе",
+        "name": "Айс Латте на Овсяном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "365.18",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 310,
+        "category": "Чай и матча",
+        "name": "Гречишный чай Ку Цяо Двойной",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "215.39",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 311,
+        "category": "Холодный кофе",
+        "name": "Колд Брю классический Пряный",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "314.82",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 312,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Лаванда-Черника Соленая карамель",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "317.41",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 729,
+        "category": "Сезонные новинки",
+        "name": "Лавандовый матча-латте [Весна] Specialty",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "388.22",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 314,
+        "category": "Авторский кофе",
+        "name": "Раф Ванильный Без кофеина",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "271.47",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 733,
+        "category": "Сезонные новинки",
+        "name": "Травяной сбор с чабрецом и медом [Весна] Соленая карамель",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "253.63",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 316,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Цитрус-Имбирь на Кокосовом",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "334.61",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 317,
+        "category": "Классический кофе",
+        "name": "Флэт Уайт (Бленд)",
+        "unit": "мл",
+        "portion_size": 200,
+        "price": "245.43",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 741,
+        "category": "Сезонные новинки",
+        "name": "Латте Сакура-Клубника [Весна] на Кокосовом",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "411.86",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 319,
+        "category": "Классический кофе",
+        "name": "Капучино (Бразилия)",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "215.84",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 747,
+        "category": "Сезонные новинки",
+        "name": "Травяной сбор с чабрецом и медом [Весна] на Миндальном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "238.96",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 749,
+        "category": "Сезонные новинки",
+        "name": "Жасминовый раф [Весна] Пряный",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "384.23",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 322,
+        "category": "Авторский кофе",
+        "name": "Раф Лавандовый Пряный",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "392.56",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 323,
+        "category": "Классический кофе",
+        "name": "Американо (Бразилия)",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "212.95",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 324,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Цитрус-Имбирь Соленая карамель",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "308.19",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 325,
+        "category": "Авторский кофе",
+        "name": "Раф Ванильный Пряный",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "334.67",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 750,
+        "category": "Сезонные новинки",
+        "name": "Жасминовый раф [Весна] на Миндальном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "379.77",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 327,
+        "category": "Классический кофе",
+        "name": "Эспрессо (Колумбия)",
+        "unit": "мл",
+        "portion_size": 60,
+        "price": "185.34",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 328,
+        "category": "Холодный кофе",
+        "name": "Колд Брю классический с Лавандой",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "281.22",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 329,
+        "category": "Чай и матча",
+        "name": "Гречишный чай Ку Цяо на Фундучном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "245.10",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 330,
+        "category": "Холодный кофе",
+        "name": "Айс Капучино Без кофеина",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "288.06",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 331,
+        "category": "Холодный кофе",
+        "name": "Бамбл кофе на Фундучном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "396.50",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 332,
+        "category": "Чай и матча",
+        "name": "Матча Латте голубая Specialty",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "356.22",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 333,
+        "category": "Лимонады и фреши",
+        "name": "Грейпфрутовый фреш на Кокосовом",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "401.82",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 334,
+        "category": "Классический кофе",
+        "name": "Капучино (Бленд)",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "245.41",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 335,
+        "category": "Авторский кофе",
+        "name": "Раф Цитрусовый Классический",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "335.55",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 753,
+        "category": "Сезонные новинки",
+        "name": "Латте Сакура-Клубника [Весна] на Овсяном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "327.32",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 337,
+        "category": "Авторский кофе",
+        "name": "Латте Фисташка-Малина Пряный",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "401.55",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 338,
+        "category": "Холодный кофе",
+        "name": "Айс Капучино с Лавандой",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "320.07",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 339,
+        "category": "Холодный кофе",
+        "name": "Эспрессо-тоник Соленая карамель",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "329.34",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 340,
+        "category": "Чай и матча",
+        "name": "Матча Латте зеленый на Кокосовом",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "297.12",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 754,
+        "category": "Сезонные новинки",
+        "name": "Жасминовый раф [Весна] на Овсяном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "348.46",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 759,
+        "category": "Сезонные новинки",
+        "name": "Латте Сакура-Клубника [Весна] с Лавандой",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "419.57",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 343,
+        "category": "Чай и матча",
+        "name": "Чай Сенча зеленый Соленая карамель",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "181.05",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 760,
+        "category": "Сезонные новинки",
+        "name": "Жасминовый раф [Весна] на Миндальном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "353.87",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 345,
+        "category": "Холодный кофе",
+        "name": "Бамбл кофе Соленая карамель",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "371.09",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 762,
+        "category": "Сезонные новинки",
+        "name": "Жасминовый раф [Весна] с Лавандой",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "296.29",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 347,
+        "category": "Холодный кофе",
+        "name": "Эспрессо-тоник с Лавандой",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "300.98",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 348,
+        "category": "Холодный кофе",
+        "name": "Айс Латте на Миндальном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "375.96",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 349,
+        "category": "Авторский кофе",
+        "name": "Латте Соленая карамель Без кофеина",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "348.00",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 350,
+        "category": "Классический кофе",
+        "name": "Американо (Бленд)",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "218.75",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 764,
+        "category": "Сезонные новинки",
+        "name": "Лавандовый матча-латте [Весна] на Овсяном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "396.51",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 352,
+        "category": "Чай и матча",
+        "name": "Матча Латте зеленый Соленая карамель",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "418.34",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 776,
+        "category": "Сезонные новинки",
+        "name": "Жасминовый раф [Весна] Без кофеина",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "392.38",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 354,
+        "category": "Лимонады и фреши",
+        "name": "Грейпфрутовый фреш на Фундучном",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "390.13",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 356,
+        "category": "Чай и матча",
+        "name": "Матча Латте зеленый на Миндальном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "270.97",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 779,
+        "category": "Сезонные новинки",
+        "name": "Латте Сакура-Клубника [Весна] Пряный",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "397.83",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 358,
+        "category": "Авторский кофе",
+        "name": "Моккачино Темный шоколад на Кокосовом",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "330.69",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 359,
+        "category": "Классический кофе",
+        "name": "Американо (Гватемала)",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "172.36",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 784,
+        "category": "Сезонные новинки",
+        "name": "Латте Сакура-Клубника [Весна] на Миндальном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "379.66",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 361,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Цитрус-Имбирь Классический",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "306.64",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 362,
+        "category": "Классический кофе",
+        "name": "Кортадо (Гватемала)",
+        "unit": "мл",
+        "portion_size": 150,
+        "price": "196.42",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 363,
+        "category": "Чай и матча",
+        "name": "Молочный улун Соленая карамель",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "267.98",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 364,
+        "category": "Авторский кофе",
+        "name": "Раф Ванильный на Миндальном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "343.79",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 365,
+        "category": "Чай и матча",
+        "name": "Матча Латте голубая Без кофеина",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "285.67",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 795,
+        "category": "Сезонные новинки",
+        "name": "Лавандовый матча-латте [Весна] Соленая карамель",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "391.89",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 367,
+        "category": "Холодный кофе",
+        "name": "Колд Брю классический Без кофеина",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "268.95",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 368,
+        "category": "Чай и матча",
+        "name": "Матча Латте голубая Соленая карамель",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "376.65",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 369,
+        "category": "Классический кофе",
+        "name": "Американо (Кения)",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "161.95",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 370,
+        "category": "Авторский кофе",
+        "name": "Латте Фисташка-Малина с Лавандой",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "390.47",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 371,
+        "category": "Чай и матча",
+        "name": "Матча Латте голубая на Миндальном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "307.53",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 796,
+        "category": "Сезонные новинки",
+        "name": "Лавандовый матча-латте [Весна] на Овсяном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "341.10",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 373,
+        "category": "Холодный кофе",
+        "name": "Колд Брю классический на Миндальном",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "304.00",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 15,
+        "category": "Сезонные новинки",
+        "name": "Айс Бамбл Манго-Маракуйя [Лето] Пряный",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "340.17",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 375,
+        "category": "Авторский кофе",
+        "name": "Раф Ванильный Specialty",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "362.10",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 376,
+        "category": "Классический кофе",
+        "name": "Эспрессо (Кения)",
+        "unit": "мл",
+        "portion_size": 30,
+        "price": "184.02",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 377,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Лаванда-Черника с Лавандой",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "314.80",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 99,
+        "category": "Сезонные новинки",
+        "name": "Эспрессо-тоник Грейпфрут [Лето] на Овсяном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "382.41",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 379,
+        "category": "Классический кофе",
+        "name": "Латте (Гватемала)",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "357.49",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 380,
+        "category": "Холодный кофе",
+        "name": "Айс Латте Specialty",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "333.57",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 104,
+        "category": "Сезонные новинки",
+        "name": "Айс Ти Персик-Мята [Лето] Классический",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "347.00",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 133,
+        "category": "Сезонные новинки",
+        "name": "Колд Брю Ваниль-Кокос [Лето] на Овсяном",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "386.55",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 383,
+        "category": "Авторский кофе",
+        "name": "Раф Ванильный Двойной",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "320.79",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 384,
+        "category": "Чай и матча",
+        "name": "Матча Латте голубая Соленая карамель",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "408.04",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 385,
+        "category": "Авторский кофе",
+        "name": "Моккачино Темный шоколад Без кофеина",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "275.06",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 386,
+        "category": "Лимонады и фреши",
+        "name": "Апельсиновый фреш на Овсяном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "368.42",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 387,
+        "category": "Холодный кофе",
+        "name": "Колд Брю классический с Лавандой",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "279.66",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 388,
+        "category": "Холодный кофе",
+        "name": "Бамбл кофе на Кокосовом",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "388.62",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 195,
+        "category": "Сезонные новинки",
+        "name": "Эспрессо-тоник Грейпфрут [Лето] Без кофеина",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "316.77",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 390,
+        "category": "Классический кофе",
+        "name": "Флэт Уайт (Кения)",
+        "unit": "мл",
+        "portion_size": 200,
+        "price": "291.22",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 217,
+        "category": "Сезонные новинки",
+        "name": "Колд Брю Ваниль-Кокос [Лето] Без кофеина",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "336.63",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 392,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Малина-Маракуйя на Овсяном",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "344.41",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 232,
+        "category": "Сезонные новинки",
+        "name": "Эспрессо-тоник Грейпфрут [Лето] Без кофеина",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "374.58",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 394,
+        "category": "Чай и матча",
+        "name": "Матча Латте зеленый Specialty",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "333.55",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 395,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Лаванда-Черника с Лавандой",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "289.23",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 396,
+        "category": "Классический кофе",
+        "name": "Фильтр-кофе (Бленд)",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "238.64",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 397,
+        "category": "Классический кофе",
+        "name": "Фильтр-кофе (Колумбия)",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "216.56",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 398,
+        "category": "Чай и матча",
+        "name": "Молочный улун Классический",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "228.25",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 257,
+        "category": "Сезонные новинки",
+        "name": "Айс Ти Персик-Мята [Лето] Пряный",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "323.85",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 400,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Лаванда-Черника Specialty",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "288.71",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 275,
+        "category": "Сезонные новинки",
+        "name": "Колд Брю Ваниль-Кокос [Лето] Пряный",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "284.20",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 276,
+        "category": "Сезонные новинки",
+        "name": "Айс Ти Персик-Мята [Лето] с Лавандой",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "351.55",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 403,
+        "category": "Авторский кофе",
+        "name": "Латте Соленая карамель Классический",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "373.17",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 404,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Цитрус-Имбирь с Лавандой",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "301.94",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 405,
+        "category": "Холодный кофе",
+        "name": "Айс Латте Соленая карамель",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "377.38",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 304,
+        "category": "Сезонные новинки",
+        "name": "Колд Брю Ваниль-Кокос [Лето] Классический",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "338.63",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 305,
+        "category": "Сезонные новинки",
+        "name": "Айс Бамбл Манго-Маракуйя [Лето] на Кокосовом",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "361.89",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 408,
+        "category": "Чай и матча",
+        "name": "Матча Латте зеленый Без кофеина",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "387.27",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 409,
+        "category": "Лимонады и фреши",
+        "name": "Апельсиновый фреш на Миндальном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "352.81",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 313,
+        "category": "Сезонные новинки",
+        "name": "Эспрессо-тоник Грейпфрут [Лето] на Фундучном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "357.15",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 318,
+        "category": "Сезонные новинки",
+        "name": "Колд Брю Ваниль-Кокос [Лето] Соленая карамель",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "278.55",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 412,
+        "category": "Холодный кофе",
+        "name": "Колд Брю классический Пряный",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "249.36",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 320,
+        "category": "Сезонные новинки",
+        "name": "Колд Брю Ваниль-Кокос [Лето] на Фундучном",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "273.94",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 415,
+        "category": "Холодный кофе",
+        "name": "Бамбл кофе с Лавандой",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "309.16",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 416,
+        "category": "Классический кофе",
+        "name": "Капучино (Бразилия)",
+        "unit": "мл",
+        "portion_size": 200,
+        "price": "199.01",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 326,
+        "category": "Сезонные новинки",
+        "name": "Айс Ти Персик-Мята [Лето] Классический",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "259.09",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 418,
+        "category": "Авторский кофе",
+        "name": "Латте Соленая карамель Без кофеина",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "349.90",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 419,
+        "category": "Авторский кофе",
+        "name": "Раф Цитрусовый Соленая карамель",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "331.23",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 374,
+        "category": "Сезонные новинки",
+        "name": "Эспрессо-тоник Грейпфрут [Лето] на Овсяном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "280.54",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 378,
+        "category": "Сезонные новинки",
+        "name": "Айс Бамбл Манго-Маракуйя [Лето] Specialty",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "355.95",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 422,
+        "category": "Холодный кофе",
+        "name": "Бамбл кофе на Кокосовом",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "291.83",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 423,
+        "category": "Холодный кофе",
+        "name": "Айс Капучино на Миндальном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "269.58",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 424,
+        "category": "Холодный кофе",
+        "name": "Бамбл кофе на Миндальном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "363.30",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 381,
+        "category": "Сезонные новинки",
+        "name": "Айс Бамбл Манго-Маракуйя [Лето] Без кофеина",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "417.03",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 426,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Цитрус-Имбирь на Кокосовом",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "365.55",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 427,
+        "category": "Чай и матча",
+        "name": "Матча Латте зеленый на Кокосовом",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "398.74",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 428,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Лаванда-Черника Specialty",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "328.15",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 399,
+        "category": "Сезонные новинки",
+        "name": "Айс Бамбл Манго-Маракуйя [Лето] Пряный",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "392.87",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 430,
+        "category": "Авторский кофе",
+        "name": "Раф Цитрусовый Specialty",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "301.12",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 431,
+        "category": "Холодный кофе",
+        "name": "Эспрессо-тоник Без кофеина",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "291.37",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 432,
+        "category": "Классический кофе",
+        "name": "Латте (Бленд)",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "248.24",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 433,
+        "category": "Авторский кофе",
+        "name": "Раф Цитрусовый Specialty",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "411.38",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 434,
+        "category": "Авторский кофе",
+        "name": "Латте Соленая карамель Пряный",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "371.53",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 435,
+        "category": "Холодный кофе",
+        "name": "Айс Латте Двойной",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "303.27",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 436,
+        "category": "Лимонады и фреши",
+        "name": "Грейпфрутовый фреш на Миндальном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "328.13",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 402,
+        "category": "Сезонные новинки",
+        "name": "Айс Бамбл Манго-Маракуйя [Лето] на Овсяном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "469.63",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 438,
+        "category": "Авторский кофе",
+        "name": "Раф Ванильный с Лавандой",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "331.64",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 410,
+        "category": "Сезонные новинки",
+        "name": "Колд Брю Ваниль-Кокос [Лето] Двойной",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "314.12",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 440,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Малина-Маракуйя Соленая карамель",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "372.39",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 414,
+        "category": "Сезонные новинки",
+        "name": "Айс Ти Персик-Мята [Лето] на Овсяном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "305.85",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 442,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Малина-Маракуйя Двойной",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "254.88",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 441,
+        "category": "Сезонные новинки",
+        "name": "Эспрессо-тоник Грейпфрут [Лето] на Кокосовом",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "379.44",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 443,
+        "category": "Сезонные новинки",
+        "name": "Айс Бамбл Манго-Маракуйя [Лето] на Фундучном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "342.45",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 445,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Лаванда-Черника на Миндальном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "367.32",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 446,
+        "category": "Классический кофе",
+        "name": "Фильтр-кофе (Колумбия)",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "246.53",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 447,
+        "category": "Авторский кофе",
+        "name": "Латте Соленая карамель с Лавандой",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "395.51",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 448,
+        "category": "Авторский кофе",
+        "name": "Латте Соленая карамель с Лавандой",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "379.13",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 449,
+        "category": "Классический кофе",
+        "name": "Капучино (Колумбия)",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "290.70",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 450,
+        "category": "Классический кофе",
+        "name": "Американо (Колумбия)",
+        "unit": "мл",
+        "portion_size": 200,
+        "price": "160.52",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 451,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Лаванда-Черника на Кокосовом",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "270.19",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 444,
+        "category": "Сезонные новинки",
+        "name": "Айс Ти Персик-Мята [Лето] Specialty",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "240.15",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 452,
+        "category": "Сезонные новинки",
+        "name": "Айс Ти Персик-Мята [Лето] Двойной",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "327.53",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 454,
+        "category": "Чай и матча",
+        "name": "Матча Латте голубая на Фундучном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "414.34",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 457,
+        "category": "Сезонные новинки",
+        "name": "Эспрессо-тоник Грейпфрут [Лето] Соленая карамель",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "350.38",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 456,
+        "category": "Классический кофе",
+        "name": "Латте (Колумбия)",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "284.96",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 473,
+        "category": "Сезонные новинки",
+        "name": "Айс Ти Персик-Мята [Лето] Без кофеина",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "368.45",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 458,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Лаванда-Черника Соленая карамель",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "312.82",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 459,
+        "category": "Авторский кофе",
+        "name": "Латте Фисташка-Малина на Кокосовом",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "349.24",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 480,
+        "category": "Сезонные новинки",
+        "name": "Эспрессо-тоник Грейпфрут [Лето] на Кокосовом",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "400.24",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 461,
+        "category": "Холодный кофе",
+        "name": "Айс Капучино Двойной",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "321.74",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 462,
+        "category": "Авторский кофе",
+        "name": "Латте Фисташка-Малина на Миндальном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "270.48",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 463,
+        "category": "Лимонады и фреши",
+        "name": "Апельсиновый фреш с Лавандой",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "292.80",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 464,
+        "category": "Авторский кофе",
+        "name": "Латте Фисташка-Малина на Овсяном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "386.91",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 465,
+        "category": "Чай и матча",
+        "name": "Матча Латте голубая на Овсяном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "302.36",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 466,
+        "category": "Холодный кофе",
+        "name": "Айс Латте Specialty",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "297.29",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 491,
+        "category": "Сезонные новинки",
+        "name": "Колд Брю Ваниль-Кокос [Лето] Двойной",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "275.40",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 468,
+        "category": "Чай и матча",
+        "name": "Чай Эрл Грей Классический",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "236.64",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 469,
+        "category": "Лимонады и фреши",
+        "name": "Апельсиновый фреш Без кофеина",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "378.56",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 470,
+        "category": "Классический кофе",
+        "name": "Американо (Гватемала)",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "183.56",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 471,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Малина-Маракуйя на Овсяном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "333.36",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 472,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Лаванда-Черника Классический",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "364.74",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 493,
+        "category": "Сезонные новинки",
+        "name": "Колд Брю Ваниль-Кокос [Лето] с Лавандой",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "370.12",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 529,
+        "category": "Сезонные новинки",
+        "name": "Колд Брю Ваниль-Кокос [Лето] на Кокосовом",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "359.91",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 475,
+        "category": "Авторский кофе",
+        "name": "Латте Соленая карамель Пряный",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "379.18",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 530,
+        "category": "Сезонные новинки",
+        "name": "Эспрессо-тоник Грейпфрут [Лето] Классический",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "338.78",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 477,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Цитрус-Имбирь Двойной",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "337.66",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 478,
+        "category": "Классический кофе",
+        "name": "Эспрессо (Бразилия)",
+        "unit": "мл",
+        "portion_size": 60,
+        "price": "156.02",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 479,
+        "category": "Лимонады и фреши",
+        "name": "Апельсиновый фреш Соленая карамель",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "343.17",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 551,
+        "category": "Сезонные новинки",
+        "name": "Колд Брю Ваниль-Кокос [Лето] на Фундучном",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "377.24",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 481,
+        "category": "Классический кофе",
+        "name": "Фильтр-кофе (Эфиопия)",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "175.24",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 482,
+        "category": "Авторский кофе",
+        "name": "Латте Фисташка-Малина на Миндальном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "403.28",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 483,
+        "category": "Авторский кофе",
+        "name": "Латте Соленая карамель Specialty",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "389.70",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 484,
+        "category": "Чай и матча",
+        "name": "Матча Латте голубая Двойной",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "317.70",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 485,
+        "category": "Авторский кофе",
+        "name": "Раф Лавандовый на Миндальном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "391.68",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 486,
+        "category": "Авторский кофе",
+        "name": "Раф Цитрусовый с Лавандой",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "289.30",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 487,
+        "category": "Холодный кофе",
+        "name": "Айс Капучино на Овсяном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "293.41",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 572,
+        "category": "Сезонные новинки",
+        "name": "Айс Бамбл Манго-Маракуйя [Лето] Классический",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "376.33",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 489,
+        "category": "Классический кофе",
+        "name": "Фильтр-кофе (Кения)",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "225.74",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 490,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Цитрус-Имбирь Specialty",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "276.08",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 581,
+        "category": "Сезонные новинки",
+        "name": "Айс Ти Персик-Мята [Лето] Без кофеина",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "254.73",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 492,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Малина-Маракуйя Соленая карамель",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "330.12",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 607,
+        "category": "Сезонные новинки",
+        "name": "Айс Ти Персик-Мята [Лето] на Овсяном",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "293.71",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 613,
+        "category": "Сезонные новинки",
+        "name": "Эспрессо-тоник Грейпфрут [Лето] с Лавандой",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "317.38",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 495,
+        "category": "Холодный кофе",
+        "name": "Айс Латте на Фундучном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "301.57",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 616,
+        "category": "Сезонные новинки",
+        "name": "Колд Брю Ваниль-Кокос [Лето] Соленая карамель",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "297.06",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 497,
+        "category": "Классический кофе",
+        "name": "Эспрессо (Бразилия)",
+        "unit": "мл",
+        "portion_size": 30,
+        "price": "137.04",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 498,
+        "category": "Холодный кофе",
+        "name": "Айс Капучино Specialty",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "288.78",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 499,
+        "category": "Авторский кофе",
+        "name": "Раф Цитрусовый Соленая карамель",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "400.82",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 500,
+        "category": "Классический кофе",
+        "name": "Эспрессо (Колумбия)",
+        "unit": "мл",
+        "portion_size": 30,
+        "price": "141.15",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 501,
+        "category": "Классический кофе",
+        "name": "Фильтр-кофе (Бразилия)",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "209.40",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 502,
+        "category": "Чай и матча",
+        "name": "Матча Латте голубая Пряный",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "304.14",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 503,
+        "category": "Авторский кофе",
+        "name": "Раф Ванильный на Овсяном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "334.85",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 504,
+        "category": "Классический кофе",
+        "name": "Капучино (Кения)",
+        "unit": "мл",
+        "portion_size": 200,
+        "price": "342.17",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 634,
+        "category": "Сезонные новинки",
+        "name": "Айс Бамбл Манго-Маракуйя [Лето] Двойной",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "420.54",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 638,
+        "category": "Сезонные новинки",
+        "name": "Айс Бамбл Манго-Маракуйя [Лето] Соленая карамель",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "333.92",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 507,
+        "category": "Классический кофе",
+        "name": "Фильтр-кофе (Бразилия)",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "198.55",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 508,
+        "category": "Холодный кофе",
+        "name": "Колд Брю классический Соленая карамель",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "294.27",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 509,
+        "category": "Лимонады и фреши",
+        "name": "Апельсиновый фреш Specialty",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "287.35",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 510,
+        "category": "Чай и матча",
+        "name": "Чай Сенча зеленый на Миндальном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "188.50",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 511,
+        "category": "Классический кофе",
+        "name": "Американо (Бразилия)",
+        "unit": "мл",
+        "portion_size": 200,
+        "price": "192.75",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 639,
+        "category": "Сезонные новинки",
+        "name": "Колд Брю Ваниль-Кокос [Лето] Specialty",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "302.78",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 662,
+        "category": "Сезонные новинки",
+        "name": "Айс Ти Персик-Мята [Лето] на Фундучном",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "359.72",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 666,
+        "category": "Сезонные новинки",
+        "name": "Эспрессо-тоник Грейпфрут [Лето] Пряный",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "389.19",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 515,
+        "category": "Авторский кофе",
+        "name": "Раф Лавандовый на Кокосовом",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "285.22",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 667,
+        "category": "Сезонные новинки",
+        "name": "Айс Бамбл Манго-Маракуйя [Лето] Классический",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "378.32",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 517,
+        "category": "Холодный кофе",
+        "name": "Колд Брю классический на Фундучном",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "240.57",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 675,
+        "category": "Сезонные новинки",
+        "name": "Колд Брю Ваниль-Кокос [Лето] на Миндальном",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "307.22",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 676,
+        "category": "Сезонные новинки",
+        "name": "Эспрессо-тоник Грейпфрут [Лето] Соленая карамель",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "366.02",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 520,
+        "category": "Авторский кофе",
+        "name": "Раф Лавандовый Пряный",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "397.99",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 521,
+        "category": "Классический кофе",
+        "name": "Капучино (Эфиопия)",
+        "unit": "мл",
+        "portion_size": 200,
+        "price": "322.59",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 681,
+        "category": "Сезонные новинки",
+        "name": "Эспрессо-тоник Грейпфрут [Лето] Двойной",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "292.85",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 523,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Цитрус-Имбирь на Миндальном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "320.78",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 524,
+        "category": "Классический кофе",
+        "name": "Латте (Бленд)",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "255.28",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 526,
+        "category": "Авторский кофе",
+        "name": "Латте Фисташка-Малина с Лавандой",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "293.82",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 527,
+        "category": "Классический кофе",
+        "name": "Американо (Бленд)",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "169.77",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 641,
+        "category": "Холодный кофе",
+        "name": "Айс Латте Пряный",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "269.06",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 559,
+        "category": "Сезонные новинки",
+        "name": "Айс Ти Персик-Мята [Лето] на Кокосовом",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "292.85",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 687,
+        "category": "Сезонные новинки",
+        "name": "Айс Ти Персик-Мята [Лето] на Кокосовом",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "326.68",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 531,
+        "category": "Холодный кофе",
+        "name": "Айс Латте на Фундучном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "373.53",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 532,
+        "category": "Авторский кофе",
+        "name": "Латте Соленая карамель на Кокосовом",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "351.10",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 533,
+        "category": "Лимонады и фреши",
+        "name": "Апельсиновый фреш Пряный",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "307.15",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 534,
+        "category": "Чай и матча",
+        "name": "Матча Латте зеленый Пряный",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "396.18",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 535,
+        "category": "Холодный кофе",
+        "name": "Бамбл кофе Specialty",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "380.67",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 536,
+        "category": "Лимонады и фреши",
+        "name": "Грейпфрутовый фреш Соленая карамель",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "322.10",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 537,
+        "category": "Холодный кофе",
+        "name": "Айс Капучино Соленая карамель",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "288.98",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 538,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Малина-Маракуйя Без кофеина",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "370.90",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 539,
+        "category": "Холодный кофе",
+        "name": "Айс Капучино Пряный",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "249.34",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 693,
+        "category": "Сезонные новинки",
+        "name": "Айс Ти Персик-Мята [Лето] Пряный",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "351.07",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 696,
+        "category": "Сезонные новинки",
+        "name": "Айс Ти Персик-Мята [Лето] Двойной",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "244.03",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 708,
+        "category": "Сезонные новинки",
+        "name": "Айс Бамбл Манго-Маракуйя [Лето] на Миндальном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "445.06",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 543,
+        "category": "Авторский кофе",
+        "name": "Моккачино Темный шоколад на Фундучном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "350.92",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 544,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Лаванда-Черника Без кофеина",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "278.02",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 545,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Лаванда-Черника Без кофеина",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "297.19",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 546,
+        "category": "Чай и матча",
+        "name": "Матча Латте зеленый Двойной",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "393.90",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 547,
+        "category": "Холодный кофе",
+        "name": "Айс Латте на Овсяном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "294.52",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 548,
+        "category": "Лимонады и фреши",
+        "name": "Грейпфрутовый фреш на Миндальном",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "446.73",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 711,
+        "category": "Сезонные новинки",
+        "name": "Айс Бамбл Манго-Маракуйя [Лето] на Кокосовом",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "457.31",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 712,
+        "category": "Сезонные новинки",
+        "name": "Айс Ти Персик-Мята [Лето] на Миндальном",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "359.29",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 716,
+        "category": "Сезонные новинки",
+        "name": "Айс Бамбл Манго-Маракуйя [Лето] Двойной",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "454.88",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 718,
+        "category": "Сезонные новинки",
+        "name": "Колд Брю Ваниль-Кокос [Лето] Specialty",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "328.24",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 553,
+        "category": "Авторский кофе",
+        "name": "Латте Соленая карамель Соленая карамель",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "291.60",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 554,
+        "category": "Авторский кофе",
+        "name": "Латте Фисташка-Малина Соленая карамель",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "271.87",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 720,
+        "category": "Сезонные новинки",
+        "name": "Айс Бамбл Манго-Маракуйя [Лето] Без кофеина",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "437.15",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 725,
+        "category": "Сезонные новинки",
+        "name": "Айс Бамбл Манго-Маракуйя [Лето] Соленая карамель",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "398.36",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 557,
+        "category": "Холодный кофе",
+        "name": "Айс Капучино на Миндальном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "289.29",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 730,
+        "category": "Сезонные новинки",
+        "name": "Колд Брю Ваниль-Кокос [Лето] на Овсяном",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "345.86",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 731,
+        "category": "Сезонные новинки",
+        "name": "Эспрессо-тоник Грейпфрут [Лето] Specialty",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "342.73",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 560,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Малина-Маракуйя Классический",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "320.87",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 561,
+        "category": "Чай и матча",
+        "name": "Матча Латте зеленый на Овсяном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "309.47",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 732,
+        "category": "Сезонные новинки",
+        "name": "Айс Бамбл Манго-Маракуйя [Лето] на Фундучном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "366.89",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 737,
+        "category": "Сезонные новинки",
+        "name": "Эспрессо-тоник Грейпфрут [Лето] с Лавандой",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "323.49",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 564,
+        "category": "Авторский кофе",
+        "name": "Раф Ванильный на Кокосовом",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "319.62",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 565,
+        "category": "Авторский кофе",
+        "name": "Раф Цитрусовый на Миндальном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "347.20",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 566,
+        "category": "Классический кофе",
+        "name": "Капучино (Бразилия)",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "245.10",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 567,
+        "category": "Лимонады и фреши",
+        "name": "Апельсиновый фреш Пряный",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "286.28",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 738,
+        "category": "Сезонные новинки",
+        "name": "Айс Бамбл Манго-Маракуйя [Лето] на Миндальном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "381.75",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 569,
+        "category": "Классический кофе",
+        "name": "Латте (Бразилия)",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "289.22",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 570,
+        "category": "Холодный кофе",
+        "name": "Бамбл кофе Двойной",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "438.04",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 571,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Лаванда-Черника Двойной",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "391.90",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 742,
+        "category": "Сезонные новинки",
+        "name": "Эспрессо-тоник Грейпфрут [Лето] Пряный",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "305.96",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 573,
+        "category": "Холодный кофе",
+        "name": "Айс Латте Классический",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "268.80",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 574,
+        "category": "Авторский кофе",
+        "name": "Латте Фисташка-Малина Двойной",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "383.74",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 743,
+        "category": "Сезонные новинки",
+        "name": "Колд Брю Ваниль-Кокос [Лето] Пряный",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "278.27",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 745,
+        "category": "Сезонные новинки",
+        "name": "Эспрессо-тоник Грейпфрут [Лето] на Миндальном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "395.17",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 756,
+        "category": "Сезонные новинки",
+        "name": "Эспрессо-тоник Грейпфрут [Лето] на Миндальном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "338.13",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 578,
+        "category": "Авторский кофе",
+        "name": "Раф Цитрусовый Пряный",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "422.39",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 758,
+        "category": "Сезонные новинки",
+        "name": "Колд Брю Ваниль-Кокос [Лето] на Кокосовом",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "285.99",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 763,
+        "category": "Сезонные новинки",
+        "name": "Эспрессо-тоник Грейпфрут [Лето] на Фундучном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "360.53",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 766,
+        "category": "Сезонные новинки",
+        "name": "Айс Бамбл Манго-Маракуйя [Лето] на Овсяном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "337.58",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 584,
+        "category": "Авторский кофе",
+        "name": "Моккачино Темный шоколад Пряный",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "328.84",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 585,
+        "category": "Чай и матча",
+        "name": "Матча Латте голубая Двойной",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "426.67",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 586,
+        "category": "Чай и матча",
+        "name": "Матча Латте зеленый с Лавандой",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "375.12",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 587,
+        "category": "Холодный кофе",
+        "name": "Бамбл кофе на Миндальном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "438.75",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 588,
+        "category": "Холодный кофе",
+        "name": "Айс Капучино Двойной",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "271.77",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 589,
+        "category": "Чай и матча",
+        "name": "Матча Латте зеленый Двойной",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "325.71",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 590,
+        "category": "Авторский кофе",
+        "name": "Раф Лавандовый Соленая карамель",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "416.05",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 591,
+        "category": "Авторский кофе",
+        "name": "Латте Соленая карамель на Фундучном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "307.28",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 772,
+        "category": "Сезонные новинки",
+        "name": "Айс Бамбл Манго-Маракуйя [Лето] с Лавандой",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "386.89",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 774,
+        "category": "Сезонные новинки",
+        "name": "Айс Бамбл Манго-Маракуйя [Лето] Specialty",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "392.50",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 594,
+        "category": "Лимонады и фреши",
+        "name": "Грейпфрутовый фреш на Овсяном",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "428.14",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 777,
+        "category": "Сезонные новинки",
+        "name": "Эспрессо-тоник Грейпфрут [Лето] Двойной",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "332.64",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 596,
+        "category": "Холодный кофе",
+        "name": "Бамбл кофе Без кофеина",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "434.42",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 597,
+        "category": "Холодный кофе",
+        "name": "Бамбл кофе Пряный",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "331.68",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 780,
+        "category": "Сезонные новинки",
+        "name": "Айс Бамбл Манго-Маракуйя [Лето] с Лавандой",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "382.96",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 781,
+        "category": "Сезонные новинки",
+        "name": "Айс Ти Персик-Мята [Лето] на Миндальном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "243.02",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 600,
+        "category": "Холодный кофе",
+        "name": "Колд Брю классический Соленая карамель",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "248.55",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 601,
+        "category": "Авторский кофе",
+        "name": "Раф Ванильный Соленая карамель",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "312.29",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 602,
+        "category": "Холодный кофе",
+        "name": "Колд Брю классический Specialty",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "278.51",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 603,
+        "category": "Авторский кофе",
+        "name": "Раф Лавандовый на Кокосовом",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "319.75",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 782,
+        "category": "Сезонные новинки",
+        "name": "Эспрессо-тоник Грейпфрут [Лето] Specialty",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "355.11",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 786,
+        "category": "Сезонные новинки",
+        "name": "Айс Ти Персик-Мята [Лето] Соленая карамель",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "250.72",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 606,
+        "category": "Авторский кофе",
+        "name": "Моккачино Темный шоколад на Кокосовом",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "335.49",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 789,
+        "category": "Сезонные новинки",
+        "name": "Колд Брю Ваниль-Кокос [Лето] Без кофеина",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "345.89",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 608,
+        "category": "Классический кофе",
+        "name": "Капучино (Кения)",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "329.72",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 609,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Малина-Маракуйя Классический",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "383.53",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 610,
+        "category": "Авторский кофе",
+        "name": "Раф Лавандовый Классический",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "304.40",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 792,
+        "category": "Сезонные новинки",
+        "name": "Колд Брю Ваниль-Кокос [Лето] на Миндальном",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "311.46",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 612,
+        "category": "Авторский кофе",
+        "name": "Раф Лавандовый на Овсяном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "388.14",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 793,
+        "category": "Сезонные новинки",
+        "name": "Эспрессо-тоник Грейпфрут [Лето] Классический",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "365.36",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 614,
+        "category": "Классический кофе",
+        "name": "Американо (Кения)",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "177.29",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 615,
+        "category": "Лимонады и фреши",
+        "name": "Грейпфрутовый фреш Без кофеина",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "381.62",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 794,
+        "category": "Сезонные новинки",
+        "name": "Айс Ти Персик-Мята [Лето] Соленая карамель",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "314.24",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 617,
+        "category": "Холодный кофе",
+        "name": "Айс Капучино Классический",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "334.20",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 618,
+        "category": "Лимонады и фреши",
+        "name": "Грейпфрутовый фреш Specialty",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "324.44",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 619,
+        "category": "Холодный кофе",
+        "name": "Айс Латте Классический",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "318.05",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 798,
+        "category": "Сезонные новинки",
+        "name": "Айс Ти Персик-Мята [Лето] с Лавандой",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "309.04",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 621,
+        "category": "Чай и матча",
+        "name": "Матча Латте голубая на Фундучном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "282.90",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 799,
+        "category": "Сезонные новинки",
+        "name": "Колд Брю Ваниль-Кокос [Лето] Классический",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "296.18",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 623,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Малина-Маракуйя Двойной",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "304.87",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 624,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Малина-Маракуйя на Фундучном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "316.31",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 625,
+        "category": "Холодный кофе",
+        "name": "Айс Капучино Классический",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "232.69",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 626,
+        "category": "Авторский кофе",
+        "name": "Моккачино Темный шоколад на Миндальном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "297.98",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 627,
+        "category": "Классический кофе",
+        "name": "Латте (Колумбия)",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "275.03",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 800,
+        "category": "Сезонные новинки",
+        "name": "Колд Брю Ваниль-Кокос [Лето] с Лавандой",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "338.24",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 528,
+        "category": "Сезонные новинки",
+        "name": "Кленовый раф с пеканом [Осень] на Овсяном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "378.83",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 630,
+        "category": "Холодный кофе",
+        "name": "Айс Капучино с Лавандой",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "271.99",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 631,
+        "category": "Холодный кофе",
+        "name": "Колд Брю классический Двойной",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "315.49",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 632,
+        "category": "Авторский кофе",
+        "name": "Латте Соленая карамель Двойной",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "366.60",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 18,
+        "category": "Сезонные новинки",
+        "name": "Пряный тыквенный латте [Осень] на Кокосовом",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "361.16",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 29,
+        "category": "Сезонные новинки",
+        "name": "Кленовый раф с пеканом [Осень] на Миндальном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "359.54",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 635,
+        "category": "Чай и матча",
+        "name": "Матча Латте зеленый на Фундучном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "318.51",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 75,
+        "category": "Сезонные новинки",
+        "name": "Кленовый раф с пеканом [Осень] Классический",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "448.57",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 127,
+        "category": "Сезонные новинки",
+        "name": "Кленовый раф с пеканом [Осень] Двойной",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "407.06",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 137,
+        "category": "Сезонные новинки",
+        "name": "Кленовый раф с пеканом [Осень] Specialty",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "320.97",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 640,
+        "category": "Лимонады и фреши",
+        "name": "Апельсиновый фреш на Фундучном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "408.02",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 642,
+        "category": "Авторский кофе",
+        "name": "Латте Фисташка-Малина Пряный",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "261.84",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 643,
+        "category": "Классический кофе",
+        "name": "Американо (Колумбия)",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "197.81",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 155,
+        "category": "Сезонные новинки",
+        "name": "Пряный тыквенный латте [Осень] с Лавандой",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "360.89",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 171,
+        "category": "Сезонные новинки",
+        "name": "Облепиховый чай [Осень] Соленая карамель",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "328.12",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 646,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Лаванда-Черника Двойной",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "278.55",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 174,
+        "category": "Сезонные новинки",
+        "name": "Облепиховый чай [Осень] с Лавандой",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "332.06",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 212,
+        "category": "Сезонные новинки",
+        "name": "Кленовый раф с пеканом [Осень] на Миндальном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "408.13",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 649,
+        "category": "Чай и матча",
+        "name": "Молочный улун на Овсяном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "216.75",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 650,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Лаванда-Черника на Овсяном",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "366.23",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 651,
+        "category": "Холодный кофе",
+        "name": "Колд Брю классический Классический",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "234.86",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 215,
+        "category": "Сезонные новинки",
+        "name": "Кленовый раф с пеканом [Осень] Без кофеина",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "355.41",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 653,
+        "category": "Классический кофе",
+        "name": "Американо (Эфиопия)",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "179.80",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 218,
+        "category": "Сезонные новинки",
+        "name": "Облепиховый чай [Осень] Specialty",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "333.94",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 246,
+        "category": "Сезонные новинки",
+        "name": "Пряный тыквенный латте [Осень] Пряный",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "389.55",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 656,
+        "category": "Холодный кофе",
+        "name": "Айс Латте на Кокосовом",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "294.69",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 657,
+        "category": "Авторский кофе",
+        "name": "Раф Ванильный на Фундучном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "405.34",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 247,
+        "category": "Сезонные новинки",
+        "name": "Пряный тыквенный латте [Осень] Пряный",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "357.72",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 659,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Лаванда-Черника на Овсяном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "308.02",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 660,
+        "category": "Чай и матча",
+        "name": "Матча Латте голубая Пряный",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "379.31",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 254,
+        "category": "Сезонные новинки",
+        "name": "Кленовый раф с пеканом [Осень] Двойной",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "399.08",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 255,
+        "category": "Сезонные новинки",
+        "name": "Кленовый раф с пеканом [Осень] Без кофеина",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "366.62",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 663,
+        "category": "Холодный кофе",
+        "name": "Бамбл кофе на Овсяном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "303.77",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 272,
+        "category": "Сезонные новинки",
+        "name": "Пряный тыквенный латте [Осень] на Кокосовом",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "439.84",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 315,
+        "category": "Сезонные новинки",
+        "name": "Кленовый раф с пеканом [Осень] на Овсяном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "444.34",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 346,
+        "category": "Сезонные новинки",
+        "name": "Пряный тыквенный латте [Осень] Соленая карамель",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "293.86",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 357,
+        "category": "Сезонные новинки",
+        "name": "Кленовый раф с пеканом [Осень] Пряный",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "439.55",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 372,
+        "category": "Сезонные новинки",
+        "name": "Облепиховый чай [Осень] Двойной",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "352.97",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 382,
+        "category": "Сезонные новинки",
+        "name": "Облепиховый чай [Осень] на Кокосовом",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "329.12",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 670,
+        "category": "Классический кофе",
+        "name": "Американо (Эфиопия)",
+        "unit": "мл",
+        "portion_size": 200,
+        "price": "194.30",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 671,
+        "category": "Лимонады и фреши",
+        "name": "Грейпфрутовый фреш на Кокосовом",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "302.34",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 391,
+        "category": "Сезонные новинки",
+        "name": "Пряный тыквенный латте [Осень] на Овсяном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "294.89",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 673,
+        "category": "Авторский кофе",
+        "name": "Раф Цитрусовый на Овсяном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "385.34",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 393,
+        "category": "Сезонные новинки",
+        "name": "Облепиховый чай [Осень] Без кофеина",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "303.15",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 439,
+        "category": "Сезонные новинки",
+        "name": "Пряный тыквенный латте [Осень] на Миндальном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "360.66",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 453,
+        "category": "Сезонные новинки",
+        "name": "Пряный тыквенный латте [Осень] Без кофеина",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "306.58",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 677,
+        "category": "Холодный кофе",
+        "name": "Айс Латте на Миндальном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "351.01",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 678,
+        "category": "Холодный кофе",
+        "name": "Бамбл кофе Соленая карамель",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "387.13",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 679,
+        "category": "Холодный кофе",
+        "name": "Айс Капучино на Фундучном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "290.41",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 680,
+        "category": "Лимонады и фреши",
+        "name": "Грейпфрутовый фреш Классический",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "324.65",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 474,
+        "category": "Сезонные новинки",
+        "name": "Облепиховый чай [Осень] на Миндальном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "351.37",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 494,
+        "category": "Сезонные новинки",
+        "name": "Кленовый раф с пеканом [Осень] Пряный",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "362.48",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 506,
+        "category": "Сезонные новинки",
+        "name": "Облепиховый чай [Осень] Классический",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "257.41",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 684,
+        "category": "Лимонады и фреши",
+        "name": "Грейпфрутовый фреш на Фундучном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "431.88",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 685,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Лаванда-Черника на Кокосовом",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "381.82",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 522,
+        "category": "Сезонные новинки",
+        "name": "Кленовый раф с пеканом [Осень] на Фундучном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "309.86",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 541,
+        "category": "Сезонные новинки",
+        "name": "Облепиховый чай [Осень] на Фундучном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "255.93",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 550,
+        "category": "Сезонные новинки",
+        "name": "Пряный тыквенный латте [Осень] на Миндальном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "387.27",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 689,
+        "category": "Авторский кофе",
+        "name": "Раф Цитрусовый Двойной",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "414.25",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 690,
+        "category": "Холодный кофе",
+        "name": "Бамбл кофе Пряный",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "443.14",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 552,
+        "category": "Сезонные новинки",
+        "name": "Кленовый раф с пеканом [Осень] на Фундучном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "427.37",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 563,
+        "category": "Сезонные новинки",
+        "name": "Пряный тыквенный латте [Осень] Двойной",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "365.06",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 695,
+        "category": "Холодный кофе",
+        "name": "Колд Брю классический на Фундучном",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "228.93",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 697,
+        "category": "Авторский кофе",
+        "name": "Раф Цитрусовый на Кокосовом",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "397.20",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 698,
+        "category": "Авторский кофе",
+        "name": "Моккачино Темный шоколад Соленая карамель",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "411.90",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 699,
+        "category": "Авторский кофе",
+        "name": "Раф Лавандовый на Овсяном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "314.77",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 700,
+        "category": "Чай и матча",
+        "name": "Матча Латте голубая Без кофеина",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "399.66",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 704,
+        "category": "Чай и матча",
+        "name": "Матча Латте зеленый с Лавандой",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "377.24",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 705,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Лаванда-Черника Пряный",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "336.10",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 709,
+        "category": "Авторский кофе",
+        "name": "Раф Лавандовый Без кофеина",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "409.55",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 714,
+        "category": "Авторский кофе",
+        "name": "Раф Цитрусовый Без кофеина",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "385.46",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 715,
+        "category": "Авторский кофе",
+        "name": "Латте Фисташка-Малина Двойной",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "268.97",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 717,
+        "category": "Авторский кофе",
+        "name": "Моккачино Темный шоколад Пряный",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "289.36",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 719,
+        "category": "Чай и матча",
+        "name": "Гречишный чай Ку Цяо с Лавандой",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "195.32",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 721,
+        "category": "Авторский кофе",
+        "name": "Раф Лавандовый Соленая карамель",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "379.55",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 722,
+        "category": "Авторский кофе",
+        "name": "Раф Лавандовый на Фундучном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "328.47",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 723,
+        "category": "Авторский кофе",
+        "name": "Раф Ванильный с Лавандой",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "387.15",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 724,
+        "category": "Холодный кофе",
+        "name": "Айс Капучино Соленая карамель",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "315.98",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 734,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Малина-Маракуйя с Лавандой",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "327.12",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 735,
+        "category": "Авторский кофе",
+        "name": "Раф Ванильный на Фундучном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "384.10",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 736,
+        "category": "Авторский кофе",
+        "name": "Раф Ванильный Specialty",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "330.61",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 740,
+        "category": "Холодный кофе",
+        "name": "Айс Латте Без кофеина",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "256.77",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 744,
+        "category": "Лимонады и фреши",
+        "name": "Апельсиновый фреш Соленая карамель",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "312.56",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 411,
+        "category": "Сезонные новинки",
+        "name": "Мандариновый раф [Зима] на Кокосовом",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "399.36",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 746,
+        "category": "Холодный кофе",
+        "name": "Колд Брю классический Двойной",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "290.32",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 413,
+        "category": "Сезонные новинки",
+        "name": "Мандариновый раф [Зима] с Лавандой",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "337.90",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 748,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Цитрус-Имбирь Двойной",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "373.39",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 727,
+        "category": "Сезонные новинки",
+        "name": "Имбирно-пряничный латте [Зима] Specialty",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "346.30",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 201,
+        "category": "Сезонные новинки",
+        "name": "Лавандовый матча-латте [Весна] Без кофеина",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "304.51",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 216,
+        "category": "Сезонные новинки",
+        "name": "Жасминовый раф [Весна] Соленая карамель",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "415.99",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 244,
+        "category": "Сезонные новинки",
+        "name": "Жасминовый раф [Весна] Двойной",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "397.56",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 286,
+        "category": "Сезонные новинки",
+        "name": "Латте Сакура-Клубника [Весна] на Овсяном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "288.23",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 755,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Малина-Маракуйя Specialty",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "356.79",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 321,
+        "category": "Сезонные новинки",
+        "name": "Травяной сбор с чабрецом и медом [Весна] Двойной",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "291.68",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 341,
+        "category": "Сезонные новинки",
+        "name": "Лавандовый матча-латте [Весна] на Кокосовом",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "385.75",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 351,
+        "category": "Сезонные новинки",
+        "name": "Жасминовый раф [Весна] на Овсяном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "284.47",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 353,
+        "category": "Сезонные новинки",
+        "name": "Жасминовый раф [Весна] с Лавандой",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "351.72",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 355,
+        "category": "Сезонные новинки",
+        "name": "Лавандовый матча-латте [Весна] Классический",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "344.86",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 366,
+        "category": "Сезонные новинки",
+        "name": "Жасминовый раф [Весна] Соленая карамель",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "351.06",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 401,
+        "category": "Сезонные новинки",
+        "name": "Латте Сакура-Клубника [Весна] Без кофеина",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "374.60",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 407,
+        "category": "Сезонные новинки",
+        "name": "Травяной сбор с чабрецом и медом [Весна] на Кокосовом",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "272.39",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 417,
+        "category": "Сезонные новинки",
+        "name": "Латте Сакура-Клубника [Весна] на Фундучном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "414.87",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 421,
+        "category": "Сезонные новинки",
+        "name": "Имбирно-пряничный латте [Зима] Пряный",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "333.40",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 713,
+        "category": "Сезонные новинки",
+        "name": "Горячий шоколад с маршмеллоу [Зима] Соленая карамель",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "296.52",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 757,
+        "category": "Сезонные новинки",
+        "name": "Имбирно-пряничный латте [Зима] на Миндальном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "332.68",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 768,
+        "category": "Авторский кофе",
+        "name": "Латте Фисташка-Малина Соленая карамель",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "331.35",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 761,
+        "category": "Сезонные новинки",
+        "name": "Горячий шоколад с маршмеллоу [Зима] Без кофеина",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "292.11",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 765,
+        "category": "Сезонные новинки",
+        "name": "Имбирно-пряничный латте [Зима] на Миндальном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "295.08",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 769,
+        "category": "Сезонные новинки",
+        "name": "Имбирно-пряничный латте [Зима] Без кофеина",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "298.95",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 785,
+        "category": "Сезонные новинки",
+        "name": "Мандариновый раф [Зима] на Овсяном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "339.49",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 576,
+        "category": "Сезонные новинки",
+        "name": "Мандариновый раф [Зима] на Миндальном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "344.23",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 577,
+        "category": "Сезонные новинки",
+        "name": "Горячий шоколад с маршмеллоу [Зима] Без кофеина",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "320.77",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 595,
+        "category": "Сезонные новинки",
+        "name": "Имбирно-пряничный латте [Зима] на Кокосовом",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "362.86",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 598,
+        "category": "Сезонные новинки",
+        "name": "Мандариновый раф [Зима] с Лавандой",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "326.38",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 599,
+        "category": "Сезонные новинки",
+        "name": "Горячий шоколад с маршмеллоу [Зима] Двойной",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "333.80",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 778,
+        "category": "Авторский кофе",
+        "name": "Раф Цитрусовый Без кофеина",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "352.40",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 604,
+        "category": "Сезонные новинки",
+        "name": "Имбирно-пряничный латте [Зима] Двойной",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "321.04",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 605,
+        "category": "Сезонные новинки",
+        "name": "Имбирно-пряничный латте [Зима] Классический",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "386.06",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 611,
+        "category": "Сезонные новинки",
+        "name": "Имбирно-пряничный латте [Зима] на Овсяном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "339.48",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 633,
+        "category": "Сезонные новинки",
+        "name": "Горячий шоколад с маршмеллоу [Зима] на Овсяном",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "277.50",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 783,
+        "category": "Авторский кофе",
+        "name": "Раф Ванильный Без кофеина",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "341.42",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 637,
+        "category": "Сезонные новинки",
+        "name": "Имбирно-пряничный латте [Зима] с Лавандой",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "361.96",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 787,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Цитрус-Имбирь Specialty",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "243.39",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 791,
+        "category": "Лимонады и фреши",
+        "name": "Лимонад Малина-Маракуйя Пряный",
+        "unit": "мл",
+        "portion_size": 600,
+        "price": "377.40",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 658,
+        "category": "Сезонные новинки",
+        "name": "Имбирно-пряничный латте [Зима] Specialty",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "385.75",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 661,
+        "category": "Сезонные новинки",
+        "name": "Имбирно-пряничный латте [Зима] на Кокосовом",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "403.02",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 668,
+        "category": "Сезонные новинки",
+        "name": "Горячий шоколад с маршмеллоу [Зима] на Фундучном",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "279.57",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 302,
+        "category": "Сезонные новинки",
+        "name": "Имбирно-пряничный латте [Зима] Соленая карамель",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "298.30",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 336,
+        "category": "Сезонные новинки",
+        "name": "Мандариновый раф [Зима] Пряный",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "432.67",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 342,
+        "category": "Сезонные новинки",
+        "name": "Мандариновый раф [Зима] Без кофеина",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "408.01",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 344,
+        "category": "Сезонные новинки",
+        "name": "Имбирно-пряничный латте [Зима] Пряный",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "376.87",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 360,
+        "category": "Сезонные новинки",
+        "name": "Мандариновый раф [Зима] на Кокосовом",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "376.65",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 389,
+        "category": "Сезонные новинки",
+        "name": "Горячий шоколад с маршмеллоу [Зима] на Фундучном",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "308.01",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 406,
+        "category": "Сезонные новинки",
+        "name": "Горячий шоколад с маршмеллоу [Зима] с Лавандой",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "330.87",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 674,
+        "category": "Сезонные новинки",
+        "name": "Имбирно-пряничный латте [Зима] с Лавандой",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "365.59",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 694,
+        "category": "Сезонные новинки",
+        "name": "Мандариновый раф [Зима] на Фундучном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "408.55",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 701,
+        "category": "Сезонные новинки",
+        "name": "Мандариновый раф [Зима] Соленая карамель",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "311.18",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 702,
+        "category": "Сезонные новинки",
+        "name": "Горячий шоколад с маршмеллоу [Зима] на Кокосовом",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "375.70",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 703,
+        "category": "Сезонные новинки",
+        "name": "Горячий шоколад с маршмеллоу [Зима] на Овсяном",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "272.50",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 751,
+        "category": "Сезонные новинки",
+        "name": "Мандариновый раф [Зима] Двойной",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "334.37",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 46,
+        "category": "Сезонные новинки",
+        "name": "Горячий шоколад с маршмеллоу [Зима] Specialty",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "292.30",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 76,
+        "category": "Сезонные новинки",
+        "name": "Горячий шоколад с маршмеллоу [Зима] Пряный",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "324.22",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 105,
+        "category": "Сезонные новинки",
+        "name": "Имбирно-пряничный латте [Зима] на Фундучном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "338.03",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 136,
+        "category": "Сезонные новинки",
+        "name": "Мандариновый раф [Зима] Классический",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "428.57",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 157,
+        "category": "Сезонные новинки",
+        "name": "Имбирно-пряничный латте [Зима] на Фундучном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "389.67",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 159,
+        "category": "Сезонные новинки",
+        "name": "Мандариновый раф [Зима] Двойной",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "392.83",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 164,
+        "category": "Сезонные новинки",
+        "name": "Мандариновый раф [Зима] Без кофеина",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "374.03",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 165,
+        "category": "Сезонные новинки",
+        "name": "Мандариновый раф [Зима] Specialty",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "400.42",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 181,
+        "category": "Сезонные новинки",
+        "name": "Горячий шоколад с маршмеллоу [Зима] Пряный",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "261.40",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 188,
+        "category": "Сезонные новинки",
+        "name": "Мандариновый раф [Зима] Соленая карамель",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "320.41",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 189,
+        "category": "Сезонные новинки",
+        "name": "Мандариновый раф [Зима] на Овсяном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "375.29",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 206,
+        "category": "Сезонные новинки",
+        "name": "Горячий шоколад с маршмеллоу [Зима] Specialty",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "349.94",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 231,
+        "category": "Сезонные новинки",
+        "name": "Имбирно-пряничный латте [Зима] Классический",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "420.09",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 291,
+        "category": "Сезонные новинки",
+        "name": "Имбирно-пряничный латте [Зима] Соленая карамель",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "312.19",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 300,
+        "category": "Сезонные новинки",
+        "name": "Имбирно-пряничный латте [Зима] Двойной",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "380.42",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 437,
+        "category": "Сезонные новинки",
+        "name": "Горячий шоколад с маршмеллоу [Зима] Двойной",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "358.47",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 455,
+        "category": "Сезонные новинки",
+        "name": "Горячий шоколад с маршмеллоу [Зима] на Миндальном",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "319.31",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 460,
+        "category": "Сезонные новинки",
+        "name": "Горячий шоколад с маршмеллоу [Зима] на Миндальном",
+        "unit": "мл",
+        "portion_size": 250,
+        "price": "295.04",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 505,
+        "category": "Сезонные новинки",
+        "name": "Имбирно-пряничный латте [Зима] Без кофеина",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "304.28",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 512,
+        "category": "Сезонные новинки",
+        "name": "Мандариновый раф [Зима] Пряный",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "432.13",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 516,
+        "category": "Сезонные новинки",
+        "name": "Мандариновый раф [Зима] Классический",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "438.55",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 519,
+        "category": "Сезонные новинки",
+        "name": "Горячий шоколад с маршмеллоу [Зима] с Лавандой",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "299.86",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 525,
+        "category": "Сезонные новинки",
+        "name": "Горячий шоколад с маршмеллоу [Зима] Классический",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "358.72",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 540,
+        "category": "Сезонные новинки",
+        "name": "Имбирно-пряничный латте [Зима] на Овсяном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "360.04",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 542,
+        "category": "Сезонные новинки",
+        "name": "Горячий шоколад с маршмеллоу [Зима] Соленая карамель",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "325.19",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 568,
+        "category": "Сезонные новинки",
+        "name": "Мандариновый раф [Зима] Specialty",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "321.40",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 767,
+        "category": "Сезонные новинки",
+        "name": "Жасминовый раф [Весна] Specialty",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "418.65",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 710,
+        "category": "Сезонные новинки",
+        "name": "Мандариновый раф [Зима] на Фундучном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "342.86",
+        "is_available": true
+    },
+    {
+        "menu_item_id": 575,
+        "category": "Сезонные новинки",
+        "name": "Пряный тыквенный латте [Осень] Классический",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "395.97",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 579,
+        "category": "Сезонные новинки",
+        "name": "Облепиховый чай [Осень] Пряный",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "308.77",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 592,
+        "category": "Сезонные новинки",
+        "name": "Облепиховый чай [Осень] на Овсяном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "256.36",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 628,
+        "category": "Сезонные новинки",
+        "name": "Пряный тыквенный латте [Осень] Specialty",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "330.18",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 629,
+        "category": "Сезонные новинки",
+        "name": "Пряный тыквенный латте [Осень] Без кофеина",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "292.44",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 648,
+        "category": "Сезонные новинки",
+        "name": "Кленовый раф с пеканом [Осень] на Кокосовом",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "440.54",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 655,
+        "category": "Сезонные новинки",
+        "name": "Кленовый раф с пеканом [Осень] на Кокосовом",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "316.18",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 664,
+        "category": "Сезонные новинки",
+        "name": "Кленовый раф с пеканом [Осень] Классический",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "353.99",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 665,
+        "category": "Сезонные новинки",
+        "name": "Кленовый раф с пеканом [Осень] Specialty",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "435.08",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 669,
+        "category": "Сезонные новинки",
+        "name": "Пряный тыквенный латте [Осень] Классический",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "427.14",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 707,
+        "category": "Сезонные новинки",
+        "name": "Кленовый раф с пеканом [Осень] Соленая карамель",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "421.84",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 726,
+        "category": "Сезонные новинки",
+        "name": "Пряный тыквенный латте [Осень] на Фундучном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "332.91",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 728,
+        "category": "Сезонные новинки",
+        "name": "Пряный тыквенный латте [Осень] Двойной",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "352.49",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 739,
+        "category": "Сезонные новинки",
+        "name": "Пряный тыквенный латте [Осень] Specialty",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "376.35",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 770,
+        "category": "Сезонные новинки",
+        "name": "Пряный тыквенный латте [Осень] Соленая карамель",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "310.26",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 771,
+        "category": "Сезонные новинки",
+        "name": "Кленовый раф с пеканом [Осень] с Лавандой",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "304.49",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 773,
+        "category": "Сезонные новинки",
+        "name": "Пряный тыквенный латте [Осень] с Лавандой",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "297.90",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 775,
+        "category": "Сезонные новинки",
+        "name": "Пряный тыквенный латте [Осень] на Овсяном",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "403.06",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 788,
+        "category": "Сезонные новинки",
+        "name": "Пряный тыквенный латте [Осень] на Фундучном",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "376.08",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 790,
+        "category": "Сезонные новинки",
+        "name": "Кленовый раф с пеканом [Осень] Соленая карамель",
+        "unit": "мл",
+        "portion_size": 300,
+        "price": "442.79",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 797,
+        "category": "Сезонные новинки",
+        "name": "Кленовый раф с пеканом [Осень] с Лавандой",
+        "unit": "мл",
+        "portion_size": 400,
+        "price": "318.32",
+        "is_available": false
+    },
+    {
+        "menu_item_id": 1,
+        "category": "Сезонные новинки",
+        "name": "Горячий шоколад с маршмеллоу [Зима] на Кокосовом",
+        "unit": "мл",
+        "portion_size": 350,
+        "price": "1000",
+        "is_available": true
+    }
+]
